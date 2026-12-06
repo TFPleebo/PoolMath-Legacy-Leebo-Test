@@ -639,22 +639,10 @@ html.pm-ios .pm-q-ios, html.pm-android .pm-q-android, html.pm-desktop .pm-q-desk
 .pm-q-save a { color: #1d4ed8; font-weight: 600; text-decoration: none; }
 .pm-q-save a:hover { text-decoration: underline; }
 
-/* Phones: readable sizes (page is laid out 790px wide and shown at about half size) */
-/* Phones: no extra scaling; same width as the calculator, text sized like the calculator's */
-html.pm-mobile .pm-q-box { max-width: none; margin: 10px 0 12px; padding: 14px 18px; }
-html.pm-mobile .pm-q-box .pm-q-lead { font-size: 20px; }
-html.pm-mobile .pm-q-box .pm-q-sub { font-size: 17px; margin-bottom: 12px; }
-html.pm-mobile .pm-q-box .pm-q-other { font-size: 15px; margin-top: 8px; }
-html.pm-mobile .pm-q-box .pm-q-note { font-size: 14px; margin-top: 6px; }
-html.pm-mobile .pm-q-btn img { height: 56px; width: auto; }
-html.pm-mobile .pm-q-save { max-width: none; font-size: 18px; }
-html.pm-mobile td { font-size: 17px; }
-html.pm-mobile input[type="text"], html.pm-mobile select { font-size: 16px; }
 @media (prefers-color-scheme: dark) {
 	.pm-q-save a { color: #93c5fd; }
 }
 </STYLE>
-<meta name="viewport" content="width=790">
 <script>
 (function(){
 	var forced = (location.search.match(/[?&]device=(ios|android|desktop)/) || [])[1];
