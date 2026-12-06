@@ -611,16 +611,26 @@ body.compact .tfp-reveal-cta {
 
 /* === POOLMATH APP: quiet, device-aware === */
 .pm-q-box {
-	margin: 16px auto 20px; padding: 16px 22px; max-width: 720px;
-	background: linear-gradient(135deg, #e0f4fc 0%, #b8e4f7 100%);
-	border: 1px solid #5ba3c8; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-	text-align: center; font-size: 14px; line-height: 1.5; color: #333;
+	position: relative; overflow: hidden;
+	margin: 16px auto 20px; padding: 18px 22px; max-width: 720px;
+	border-radius: 12px; box-shadow: 0 4px 14px rgba(18,28,61,.22);
+	text-align: center; font-size: 14px; line-height: 1.5; color: #fff;
+	background:
+		linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px) 0 0 / 24px 24px,
+		linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px) 0 0 / 24px 24px,
+		radial-gradient(60% 90% at 80% 20%, rgba(150,90,230,.30), transparent 65%),
+		linear-gradient(160deg, #15224a 0%, #1b2d5e 55%, #121c3d 100%);
 }
-.pm-q-box .pm-q-lead { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: #1e3a5f; }
-.pm-q-box .pm-q-sub { margin: 0 0 12px; color: #444; }
-.pm-q-box .pm-q-other { margin: 8px 0 0; font-size: 12.5px; color: #4b5563; }
-.pm-q-box .pm-q-other a { color: #1d4ed8; }
-.pm-q-box .pm-q-note { margin: 10px 0 0; font-size: 11.5px; color: #6b7280; }
+.pm-q-box::after { /* faint trend line, like the app's charts */
+	content: ""; position: absolute; inset: 0; pointer-events: none;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 200' preserveAspectRatio='none'%3E%3Cpolyline fill='none' stroke='%23d58cff' stroke-opacity='.35' stroke-width='2' stroke-linejoin='round' points='0,170 60,162 120,176 180,150 240,158 300,132 360,142 420,118 480,126 540,100 600,108 660,84 720,90'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.pm-q-box > * { position: relative; z-index: 1; }
+.pm-q-box .pm-q-lead { margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #fff; }
+.pm-q-box .pm-q-sub { margin: 0 0 12px; color: rgba(255,255,255,.85); }
+.pm-q-box .pm-q-other { margin: 8px 0 0; font-size: 12.5px; color: rgba(255,255,255,.75); }
+.pm-q-box .pm-q-other a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.pm-q-box .pm-q-note { margin: 10px 0 0; font-size: 11.5px; color: rgba(255,255,255,.55); }
 .pm-q-btn { display: inline-block; vertical-align: middle; line-height: 0; }
 .pm-q-btn img { border-radius: 6px; }
 .pm-q-web {
